@@ -65,6 +65,11 @@ button {
     padding: 10px;
     text-align: center;
     width: 50px;
+    transition: all .1s ease-out;
+}
+
+button:active {
+    transform: scale(0.95);
 }
 
 
